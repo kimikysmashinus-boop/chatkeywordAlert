@@ -1,0 +1,7 @@
+## Interface: 11505
+## Title: Chat Keyword Alert
+## Notes: Plays sound when keywords appear in chat
+## Author: You
+## Version: 1.0
+
+ChatKeywordAlert.lua
